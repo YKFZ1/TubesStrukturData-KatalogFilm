@@ -7,6 +7,8 @@ using namespace std;
 
 // ============================================================================
 // MODUL 1: BINARY SEARCH TREE (CRUD & TRAVERSAL KATALOG FILM)
+// MODUL 1: BINARY SEARCH TREE [PIC: Rachmadiaz]
+// ============================================================================
 // ============================================================================
 
 // Alokasi node baru untuk Film (Parent MLL sekaligus Node BST)
@@ -137,6 +139,7 @@ FilmNode* deleteFilm(FilmNode* root, string judul) {
         root->right = deleteFilm(root->right, judul);
     } else {
         // Kasus 1 & 2: Node memiliki 0 atau 1 anak
+        
         if (root->left == nullptr) {
             FilmNode* temp = root->right;
             hapusSemuaAktor(root->headAktor);
@@ -169,6 +172,7 @@ FilmNode* deleteFilm(FilmNode* root, string judul) {
 
 // ============================================================================
 // MODUL 2: MULTIPLE LINKED LIST (MANAJEMEN AKTOR PER FILM)
+// ============================================================================
 // ============================================================================
 
 // Menambahkan node aktor baru ke akhir Child List milik film tertentu
