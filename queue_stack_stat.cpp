@@ -6,6 +6,8 @@ using namespace std;
 
 // ============================================================================
 // INISIALISASI & PENGECEKAN QUEUE / STACK
+// MODUL 3: QUEUE - WATCHLIST / ANTREAN TONTONAN [PIC: Syahrul]
+// ============================================================================
 // ============================================================================
 
 void initQueue(WatchlistQueue &Q) {
@@ -107,6 +109,7 @@ void tampilHistory(StackNode* top) {
 
 // ============================================================================
 // MODUL 4: PENGOLAHAN STATISTIKA DASAR PADA BST
+// MODUL 4: STACK - WATCH HISTORY / RIWAYAT TONTONAN [PIC: Mirza]
 // ============================================================================
 
 // Menghitung total jumlah film yang tersimpan di katalog (Counting)
